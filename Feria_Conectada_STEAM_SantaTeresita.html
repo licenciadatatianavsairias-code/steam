@@ -1,0 +1,101 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feria Conectada | I.E. Santa Teresita del Niño Jesús</title>
+<style>
+:root{color-scheme:light;--bg:#f5f8f4;--card:#fff;--ink:#17261f;--hoja:#14533c;--mango:#f2b21b;--guayaba:#b93a55;--line:#cfdcd2}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a15;--card:#18261f;--ink:#e6efe9;--hoja:#8fd0ae;--guayaba:#f28ba0;--line:#2f4439}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Trebuchet MS",Verdana,sans-serif}
+header{background:#14533c;color:#fff;border-bottom:10px solid var(--mango)}
+.w{max-width:920px;margin:auto;padding:28px 18px}
+h1{font:700 clamp(2.4rem,8vw,4.4rem)/1 Georgia,serif;margin:.3em 0}h2{font:700 1.7rem/1.2 Georgia,serif;color:var(--hoja);margin:0 0 .6em}h3{margin:1.2em 0 .3em;font-size:1.05rem}
+nav{display:flex;flex-wrap:wrap;gap:14px}nav a{color:#fff}
+section{border-bottom:1px solid var(--line)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--mango);padding:2px 16px 8px}
+.t{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card)}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--hoja)}
+pre{background:var(--card);border-left:5px solid var(--guayaba);padding:12px;overflow-x:auto}
+.q{font:italic 1.3rem/1.4 Georgia,serif;border-left:5px solid var(--guayaba);padding-left:14px}
+input,select{font:inherit;padding:6px;width:100%;margin-bottom:8px}output{font:700 2rem Georgia,serif;color:var(--guayaba)}
+a{color:var(--hoja)}
+@media print{nav,.demo{display:none}header{background:none;color:#000}.c,tr{break-inside:avoid}}
+</style></head><body>
+<header><div class="w">
+<div>Institución Educativa Santa Teresita del Niño Jesús · Corregimiento El Carmen, Dagua (Valle del Cauca)</div>
+<h1>Feria Conectada</h1>
+<p>Un reto de nuestra Feria Agroindustrial, varias soluciones creadas por estudiantes con MIT App Inventor.</p>
+<p>Área: Tecnología e Informática, con enfoque STEAM. Grado sugerido: 10.° (adaptable a 9.° y 11.°). Docente: ______________________</p>
+<nav><a href="#reto">El reto</a><a href="#ruta">Ruta</a><a href="#ejemplo">Ejemplo</a><a href="#recursos">Sin internet</a><a href="#eval">Evaluación</a></nav>
+</div></header>
+<main>
+<section id="reto"><div class="w"><h2>El reto</h2>
+<p>En nuestra zona, el campo, las fincas y el comercio de fin de semana hacen parte de la vida cotidiana, y cada año la institución realiza su Feria Agroindustrial. La propuesta aprovecha ese escenario para que el celular pase de ser solo consumo a ser herramienta de creación.</p>
+<p class="q">¿Cómo podríamos mejorar la organización de un stand y la atención a los visitantes de la Feria mediante una aplicación móvil?</p>
+<p>Antes de programar, cada equipo confirma la necesidad: observa o entrevista a quienes han atendido un stand. Si aparece un problema más importante, se ajusta la pregunta.</p>
+<h3>Propósito de aprendizaje</h3><p>Diseñar, probar y sustentar una solución tecnológica a una necesidad del contexto, explicando su lógica, sus límites y su efecto en la comunidad.</p>
+<h3>Referente curricular</h3><p>Componentes de las Orientaciones del MEN (2022): naturaleza y evolución; uso y apropiación; solución de problemas; tecnología, informática y sociedad. El área no cuenta con DBA, por eso no se citan.</p>
+<h3>Cuatro caminos posibles</h3><div class="g">
+<div class="c"><h3>Caja del stand</h3><p>Calcula el valor de la venta y acumula el total del día.</p></div>
+<div class="c"><h3>Vitrina de productos</h3><p>Muestra productos, precios, ingredientes y disponibilidad.</p></div>
+<div class="c"><h3>De la finca al stand</h3><p>Explica el origen de la materia prima y su transformación.</p></div>
+<div class="c"><h3>Manos limpias</h3><p>Lista de chequeo de higiene y manipulación antes y durante la venta.</p></div>
+</div></div></section>
+<section id="ruta"><div class="w"><h2>Ruta de seis semanas</h2><div class="t"><table>
+<tr><th>Semana</th><th>Qué hacen los estudiantes</th><th>Evidencia</th></tr>
+<tr><td>1</td><td>Observan, entrevistan y delimitan la necesidad.</td><td>Ficha del reto</td></tr>
+<tr><td>2</td><td>Investigan precios, costos, productos e higiene.</td><td>Datos y fuentes consultadas</td></tr>
+<tr><td>3</td><td>Dibujan pantallas en papel y escriben el algoritmo.</td><td>Bocetos y diagrama de flujo</td></tr>
+<tr><td>4</td><td>Construyen la primera versión en App Inventor.</td><td>Archivo .aia y bloques explicados</td></tr>
+<tr><td>5</td><td>Otro equipo prueba la app; se corrigen errores.</td><td>Registro de pruebas</td></tr>
+<tr><td>6</td><td>Sustentan y reflexionan; usan la app en la Feria si la fecha coincide.</td><td>Exposición y reflexión individual</td></tr>
+</table></div>
+<h3>Roles en equipos de cuatro (rotan cada dos semanas)</h3><p>Indagación, diseño, programación y pruebas. Todos deben poder explicar la app completa.</p></div></section>
+<section id="ejemplo"><div class="w"><h2>Ejemplo desarrollado: Caja del stand</h2>
+<div class="g"><div class="c demo"><h3>Simulación de la idea</h3>
+<label>Producto (precios de ejemplo)<select id="p"><option value="3000">Jugo natural, $3.000</option><option value="2000">Arepa, $2.000</option><option value="5000">Dulce casero, $5.000</option></select></label>
+<label>Cantidad<input id="n" type="number" min="1" step="1" value="1"></label>
+<p>Total: <output id="o">$3.000</output></p></div>
+<div class="c"><h3>Componentes en App Inventor</h3><p>ListPicker (producto), TextBox numérico (cantidad), dos Button (calcular y registrar), Label (total), TinyDB (guardar el acumulado) y Notifier (avisar errores).</p></div></div>
+<h3>Lógica en pseudocódigo (se traduce a bloques)</h3>
+<pre>al pulsar Calcular:
+   si cantidad está vacía o no es un entero mayor que 0:
+       mostrar aviso
+   si no:
+       total ← precio × cantidad
+
+al pulsar Registrar:
+   si hay un total calculado:
+       acumulado ← leer de TinyDB (0 si no existe) + total
+       guardar acumulado en TinyDB
+       borrar cantidad y total</pre>
+<h3>Pruebas mínimas</h3><div class="t"><table>
+<tr><th>Prueba</th><th>Resultado esperado</th></tr>
+<tr><td>3 arepas de $2.000</td><td>Total $6.000</td></tr>
+<tr><td>Cantidad vacía, 0 o negativa</td><td>Aviso y no registra</td></tr>
+<tr><td>Cambiar la cantidad después de calcular</td><td>Se borra el total anterior</td></tr>
+<tr><td>Cerrar y abrir la app</td><td>El acumulado se conserva</td></tr></table></div>
+<p>La app apoya el control, pero no reemplaza el registro escrito ni el procedimiento institucional para entregar los dineros.</p>
+<h3>Integración STEAM</h3><div class="t"><table>
+<tr><th>Área</th><th>Aporte</th></tr>
+<tr><td>Ciencia</td><td>Conservación e higiene de alimentos.</td></tr>
+<tr><td>Tecnología</td><td>Programación por bloques y almacenamiento de datos.</td></tr>
+<tr><td>Ingeniería</td><td>Diseñar, probar y mejorar el prototipo.</td></tr>
+<tr><td>Artes</td><td>Identidad del stand, iconos y pantallas legibles.</td></tr>
+<tr><td>Matemáticas</td><td>Costos, precios, ganancia y verificación de totales.</td></tr></table></div></div></section>
+<section id="recursos"><div class="w"><h2>Si el internet falla</h2><div class="g">
+<div class="c"><h3>No necesita conexión</h3><p>Entrevistas, costos, bocetos en papel, algoritmo, tarjetas de bloques y la simulación manual de la app. La app del ejemplo, ya instalada, funciona sin internet.</p></div>
+<div class="c"><h3>Sí la necesita</h3><p>El editor web de App Inventor y la generación del instalador (APK). Conviene programar esas sesiones con anticipación y guardar copia del archivo .aia.</p></div>
+<div class="c"><h3>Equipos y cuidado</h3><p>Un celular Android o computador compartido por equipo, sin exigir que el estudiante lo compre. Uso acordado según el Manual de Convivencia y sin recoger datos personales.</p></div></div>
+<h3>Ritmos de aprendizaje</h3><p>Ofrecer una plantilla de pantallas a quien necesite apoyo, y como ampliación pedir inventario o ganancia por producto. Se puede sustentar de forma oral, escrita o con demostración.</p></div></section>
+<section id="eval"><div class="w"><h2>Evaluación formativa</h2><p>Ponderación propuesta; debe ajustarse al SIEE de la institución.</p><div class="t"><table>
+<tr><th>Criterio</th><th>Peso</th><th>Desempeño alto</th></tr>
+<tr><td>Comprensión de la necesidad</td><td>20 %</td><td>La sustenta con lo observado o preguntado.</td></tr>
+<tr><td>Diseño y algoritmo</td><td>20 %</td><td>Pantallas claras y pasos coherentes.</td></tr>
+<tr><td>Programación</td><td>20 %</td><td>Funciona y el estudiante explica sus bloques.</td></tr>
+<tr><td>Pruebas y mejora</td><td>20 %</td><td>Registra errores y demuestra los cambios.</td></tr>
+<tr><td>Colaboración y pensamiento crítico</td><td>20 %</td><td>Cumple su rol y reconoce límites y efectos de la solución.</td></tr></table></div>
+<p>Incluye autoevaluación y coevaluación breves. Para Superior, además propone y prueba una mejora no pedida.</p>
+<h3>Referencia</h3><p>Ministerio de Educación Nacional. (2022). <i>Orientaciones curriculares para el área de tecnología e informática en educación básica y media</i>. <a href="https://www.mineducacion.gov.co/1780/articles-411706_recurso_5.pdf">https://www.mineducacion.gov.co/1780/articles-411706_recurso_5.pdf</a></p></div></section>
+</main>
+<script>
+const p=document.getElementById('p'),n=document.getElementById('n'),o=document.getElementById('o');
+function f(){const q=Number(n.value);o.textContent=Number.isInteger(q)&&q>0?'$'+(q*p.value).toLocaleString('es-CO'):'Escriba una cantidad válida'}
+p.onchange=n.oninput=f;
+</script></body></html>
